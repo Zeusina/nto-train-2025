@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Application properties for custom modes ###
+
+application-*.properties
